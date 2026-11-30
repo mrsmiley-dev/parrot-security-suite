@@ -1,5 +1,9 @@
 # Final Review
 
+## Layout
+
+The suite is a full monorepo. Cloning `parrot-security-suite` provides all tools and the GUI.
+
 ## Checks performed
 
 - Suite install script works

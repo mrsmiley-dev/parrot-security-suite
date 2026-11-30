@@ -1,4 +1,4 @@
-.PHONY: install check quality manifest artifacts desktop desktop-remove
+.PHONY: install check quality manifest artifacts release tags desktop desktop-remove
 
 install:
 	./scripts/install-suite.sh
@@ -14,6 +14,12 @@ manifest:
 
 artifacts:
 	./scripts/build-artifacts.sh
+
+release:
+	./scripts/prepare-release.sh
+
+tags:
+	./scripts/tag-release.sh
 
 desktop:
 	./scripts/install-desktop.sh

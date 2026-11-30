@@ -1,0 +1,7 @@
+"""Asset helpers."""
+
+from pathlib import Path
+
+
+def asset_path(name: str) -> Path:
+    return Path(__file__).resolve().parent / "assets" / name

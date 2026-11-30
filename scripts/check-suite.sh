@@ -5,16 +5,14 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
 for tool in \
-  ../parrot-vulnerability-scanner \
-  ../parrot-password-strength-analyzer \
-  ../parrot-network-traffic-monitor \
-  ../parrot-file-integrity-monitor \
-  ../parrot-security-gui
+  tools/parrot-vulnerability-scanner \
+  tools/parrot-password-strength-analyzer \
+  tools/parrot-network-traffic-monitor \
+  tools/parrot-file-integrity-monitor \
+  gui
 do
   echo "== $tool =="
-  if [ -x "$tool/.venv/bin/python" ]; then
-    PYTHON="$tool/.venv/bin/python"
-  elif [ -x .venv/bin/python ]; then
+  if [ -x .venv/bin/python ]; then
     PYTHON="$ROOT/.venv/bin/python"
   else
     PYTHON=python3

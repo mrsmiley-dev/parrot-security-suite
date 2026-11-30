@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Parrot Security Suite
+Comment=Unified desktop console for Parrot security tools
+Exec=/home/cyebrjudea/Projects/parrot-security-gui/.venv/bin/parrot-gui
+Icon=/home/cyebrjudea/Projects/parrot-security-gui/assets/parrot-256.png
+Terminal=false
+Categories=Security;System;Utility;
+StartupNotify=true

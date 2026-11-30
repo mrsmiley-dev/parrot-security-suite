@@ -2,7 +2,14 @@
 
 ## Overview
 
-Parrot Security Suite is a collection of local-first Linux security tools plus a unified desktop GUI.
+Parrot Security Suite is a monorepo containing local-first Linux security tools plus a unified desktop GUI.
+
+```text
+tools/   standalone CLI tools
+gui/     desktop GUI
+scripts/ install/check/build/release helpers
+docs/    public documentation
+```
 
 ```text
 +---------------------------+

@@ -12,23 +12,18 @@ fi
 
 echo "== Compile all packages =="
 for tool in \
-  ../parrot-vulnerability-scanner \
-  ../parrot-password-strength-analyzer \
-  ../parrot-network-traffic-monitor \
-  ../parrot-file-integrity-monitor \
-  ../parrot-security-gui
+  tools/parrot-vulnerability-scanner \
+  tools/parrot-password-strength-analyzer \
+  tools/parrot-network-traffic-monitor \
+  tools/parrot-file-integrity-monitor \
+  gui
 do
   "$PYTHON" -m compileall -q -x '(\.venv|build|dist|\.git|__pycache__)' "$tool"
 done
 
 echo "== Critical lint =="
 if "$PYTHON" -m ruff --version >/dev/null 2>&1; then
-  "$PYTHON" -m ruff check --select E9,F63,F7,F82 \
-    ../parrot-vulnerability-scanner \
-    ../parrot-password-strength-analyzer \
-    ../parrot-network-traffic-monitor \
-    ../parrot-file-integrity-monitor \
-    ../parrot-security-gui
+  "$PYTHON" -m ruff check --select E9,F63,F7,F82 tools gui
 else
   echo "ruff not installed; skipping critical lint"
 fi

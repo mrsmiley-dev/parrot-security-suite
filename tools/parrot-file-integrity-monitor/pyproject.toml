@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parrot-file-integrity-monitor"
+version = "0.1.0"
+description = "A local file integrity monitor with baseline hashing, change detection, and a modern CLI dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Parrot File Integrity Monitor contributors" }]
+keywords = ["file-integrity", "fim", "security", "hashing", "monitoring", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: System :: Monitoring",
+]
+dependencies = []
+
+[project.scripts]
+parrot-fim = "parrot_fim.cli:main"
+parrot-file-integrity-monitor = "parrot_fim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["parrot_fim*"]
+
+[tool.setuptools.package-data]
+parrot_fim = ["py.typed"]

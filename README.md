@@ -42,9 +42,26 @@ More: [History](assets/screenshots/history.png), [Schedules](assets/screenshots/
 ## Quick start
 
 ```bash
+git clone <your-repo-url>
+cd parrot-security-suite
 ./scripts/install-suite.sh
 source .venv/bin/activate
 parrot-gui
+```
+
+This is a full monorepo: cloning it gives you all tools and the GUI.
+
+```text
+parrot-security-suite/
+  tools/
+    parrot-vulnerability-scanner/
+    parrot-password-strength-analyzer/
+    parrot-network-traffic-monitor/
+    parrot-file-integrity-monitor/
+  gui/
+  scripts/
+  docs/
+  assets/
 ```
 
 For manual installation and distribution-specific notes, see [Install Guide](docs/INSTALL.md).

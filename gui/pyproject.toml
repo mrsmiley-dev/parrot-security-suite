@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parrot-security-gui"
+dynamic = ["version"]
+description = "A unified desktop GUI for the Parrot security tool suite."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Parrot Security GUI contributors" }]
+keywords = ["security", "gui", "tkinter", "parrot", "desktop"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: X11 Applications",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = ["customtkinter>=5.2", "pillow>=10", "reportlab>=4"]
+
+[project.scripts]
+parrot-gui = "parrot_gui.app:main"
+parrot-gui-runner = "parrot_gui.runner:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "parrot_gui.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["parrot_gui*"]
+
+[tool.setuptools.package-data]
+parrot_gui = ["assets/*.png"]

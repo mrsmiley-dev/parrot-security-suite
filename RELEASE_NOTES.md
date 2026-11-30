@@ -1,4 +1,8 @@
-# Parrot Security Suite 0.1.0 — Release Notes
+# Parrot Security Suite 0.2.0 — Release Notes
+
+## Monorepo
+
+This release consolidates all tools and the GUI into one repository. Cloning the repo and running `./scripts/install-suite.sh` installs the full suite.
 
 ## Highlights
 

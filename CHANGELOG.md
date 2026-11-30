@@ -1,5 +1,14 @@
 # Suite Changelog
 
+## 0.2.0 — monorepo
+
+- Converted the suite to a full monorepo.
+- All tools now live under `tools/`.
+- GUI now lives under `gui/`.
+- Install/check/quality/build scripts use internal paths.
+- CI works from a single repository.
+- GUI auto-detects the monorepo tool layout.
+
 ## 0.1.0 — preparation release
 
 - Created umbrella suite structure.

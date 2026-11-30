@@ -6,11 +6,11 @@ cd "$ROOT"
 mkdir -p dist
 
 for tool in \
-  ../parrot-vulnerability-scanner \
-  ../parrot-password-strength-analyzer \
-  ../parrot-network-traffic-monitor \
-  ../parrot-file-integrity-monitor \
-  ../parrot-security-gui
+  tools/parrot-vulnerability-scanner \
+  tools/parrot-password-strength-analyzer \
+  tools/parrot-network-traffic-monitor \
+  tools/parrot-file-integrity-monitor \
+  gui
 do
   echo "Building wheel: $tool"
   python3 -m pip wheel --no-deps --no-build-isolation --wheel-dir "$ROOT/dist" "$tool"

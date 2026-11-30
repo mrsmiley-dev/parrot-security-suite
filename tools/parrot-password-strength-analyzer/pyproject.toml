@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parrot-password-strength-analyzer"
+version = "0.1.0"
+description = "A local-first password strength analyzer and secure secret generator with a modern CLI dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Parrot Password Strength Analyzer contributors" }]
+keywords = ["password", "security", "strength", "passphrase", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+parrot-password = "parrot_password.cli:main"
+parrot-password-strength-analyzer = "parrot_password.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["parrot_password*"]
+
+[tool.setuptools.package-data]
+parrot_password = ["py.typed"]

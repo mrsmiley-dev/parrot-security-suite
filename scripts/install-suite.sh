@@ -12,11 +12,11 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 
 for tool in \
-  ../parrot-vulnerability-scanner \
-  ../parrot-password-strength-analyzer \
-  ../parrot-network-traffic-monitor \
-  ../parrot-file-integrity-monitor \
-  ../parrot-security-gui
+  tools/parrot-vulnerability-scanner \
+  tools/parrot-password-strength-analyzer \
+  tools/parrot-network-traffic-monitor \
+  tools/parrot-file-integrity-monitor \
+  gui
 do
   if [ -d "$tool" ]; then
     python -m pip install -e "$tool"

@@ -20,7 +20,7 @@ Package names may vary slightly by distribution.
 
 ## Install the full suite locally
 
-From the umbrella repository, with all tool repositories/directories available as siblings:
+From the monorepo root:
 
 ```bash
 ./scripts/install-suite.sh
@@ -42,7 +42,7 @@ python -m pip install -e .
 parrot-gui
 ```
 
-The GUI expects sibling tool directories by default. You can override the location:
+In the monorepo, the GUI finds tools under `tools/` automatically. You can override the location:
 
 ```bash
 export PARROT_PROJECTS_ROOT=/path/to/Projects
@@ -60,7 +60,7 @@ The GUI repository includes a `.desktop` file. Copy it to:
 
 ```bash
 mkdir -p ~/.local/share/applications
-cp ../parrot-security-gui/parrot-security-gui.desktop ~/.local/share/applications/
+cp gui/parrot-security-gui.desktop ~/.local/share/applications/
 ```
 
 Adjust `Exec` and `Icon` paths if needed.

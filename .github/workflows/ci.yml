@@ -8,40 +8,7 @@ jobs:
   suite:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout suite
-        uses: actions/checkout@v4
-        with:
-          path: parrot-security-suite
-
-      - name: Checkout vulnerability scanner
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/parrot-vulnerability-scanner
-          path: parrot-vulnerability-scanner
-
-      - name: Checkout password analyzer
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/parrot-password-strength-analyzer
-          path: parrot-password-strength-analyzer
-
-      - name: Checkout network monitor
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/parrot-network-traffic-monitor
-          path: parrot-network-traffic-monitor
-
-      - name: Checkout file integrity monitor
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/parrot-file-integrity-monitor
-          path: parrot-file-integrity-monitor
-
-      - name: Checkout GUI
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/parrot-security-gui
-          path: parrot-security-gui
+      - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
@@ -51,9 +18,10 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb
 
       - name: Install suite
-        working-directory: parrot-security-suite
         run: ./scripts/install-suite.sh
 
       - name: Quality checks
-        working-directory: parrot-security-suite
         run: ./scripts/quality.sh
+
+      - name: Build artifacts
+        run: ./scripts/build-artifacts.sh

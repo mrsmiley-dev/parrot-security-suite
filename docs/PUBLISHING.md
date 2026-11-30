@@ -2,84 +2,54 @@
 
 Publishing is performed manually by the maintainer.
 
-## 1. Create GitHub repositories
+## 1. Create one GitHub repository
 
-Suggested repository names:
+Suggested name:
 
-- `parrot-vulnerability-scanner`
-- `parrot-password-strength-analyzer`
-- `parrot-network-traffic-monitor`
-- `parrot-file-integrity-monitor`
-- `parrot-security-gui`
-- `parrot-security-suite`
-
-## 2. Add remotes
-
-Example:
-
-```bash
-OWNER=your-github-name
-
-for repo in \
-  parrot-vulnerability-scanner \
-  parrot-password-strength-analyzer \
-  parrot-network-traffic-monitor \
-  parrot-file-integrity-monitor \
-  parrot-security-gui \
-  parrot-security-suite
-do
-  git -C "../$repo" remote add origin "git@github.com:$OWNER/$repo.git"
-done
+```text
+parrot-security-suite
 ```
 
-Run from `parrot-security-suite`, or adjust paths.
+This is a full monorepo containing all tools and the GUI.
 
-## 3. Push branches and tags
+## 2. Add remote
 
 ```bash
-for repo in \
-  parrot-vulnerability-scanner \
-  parrot-password-strength-analyzer \
-  parrot-network-traffic-monitor \
-  parrot-file-integrity-monitor \
-  parrot-security-gui \
-  parrot-security-suite
-do
-  git -C "../$repo" push -u origin main
-  git -C "../$repo" push --tags
-done
+git remote add origin git@github.com:YOUR_NAME/parrot-security-suite.git
 ```
 
-## 4. Create GitHub Releases
+## 3. Push branch and tag
 
-Suggested tags:
+```bash
+git push -u origin main
+git push --tags
+```
 
-| Repository | Tag |
-|---|---|
-| parrot-vulnerability-scanner | v0.1.0 |
-| parrot-password-strength-analyzer | v0.1.0 |
-| parrot-network-traffic-monitor | v0.1.0 |
-| parrot-file-integrity-monitor | v0.1.0 |
-| parrot-security-gui | v0.8.1 |
-| parrot-security-suite | v0.1.0 |
+## 4. Create GitHub Release
+
+Suggested tag:
+
+```text
+v0.2.0
+```
 
 Upload artifacts from:
 
 ```text
-parrot-security-suite/dist/
+dist/
 ```
 
-Recommended suite release assets:
+Recommended release assets:
 
-- `parrot-security-suite-0.1.0.tar.gz`
-- `parrot-security-suite-0.1.0.tar.gz.sha256`
+- `parrot-security-suite-0.2.0.tar.gz`
+- `parrot-security-suite-0.2.0.tar.gz.sha256`
 - individual wheels
 - `SHA256SUMS`
 - `RELEASE_NOTES.md`
 
 ## 5. Verify CI
 
-The suite CI workflow expects the tool repositories to exist under the same GitHub owner.
+The CI workflow runs from this single repository.
 
 ## 6. Optional next distribution steps
 
@@ -88,6 +58,6 @@ The suite CI workflow expects the tool repositories to exist under the same GitH
 - Ubuntu PPA
 - documentation site
 
-## Privacy note before publishing
+## Privacy note
 
-Screenshots have been sanitized: local hostname, username, interface names, and local paths are blurred. Review them again before publishing if you add new screenshots.
+Screenshots have been sanitized: local hostname, username, interface names, and local paths are blurred. Review new screenshots before publishing.

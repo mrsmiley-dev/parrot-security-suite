@@ -10,7 +10,7 @@ for tool in \
   tools/parrot-password-strength-analyzer \
   tools/parrot-network-traffic-monitor \
   tools/parrot-file-integrity-monitor \
-  gui
+  ./gui
 do
   echo "Building wheel: $tool"
   python3 -m pip wheel --no-deps --no-build-isolation --wheel-dir "$ROOT/dist" "$tool"

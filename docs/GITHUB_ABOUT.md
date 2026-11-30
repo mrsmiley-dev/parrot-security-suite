@@ -17,7 +17,7 @@ A local-first Linux security toolkit with a unified desktop GUI and standalone C
 Optional:
 
 ```text
-https://github.com/YOUR_NAME/parrot-security-suite#readme
+https://github.com/CyberJudea-Dev/parrot-security-suite#readme
 ```
 
 ## Topics

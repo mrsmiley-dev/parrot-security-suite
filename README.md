@@ -42,7 +42,7 @@ More: [History](assets/screenshots/history.png), [Schedules](assets/screenshots/
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/CyberJudea-Dev/parrot-security-suite.git
 cd parrot-security-suite
 ./scripts/install-suite.sh
 source .venv/bin/activate

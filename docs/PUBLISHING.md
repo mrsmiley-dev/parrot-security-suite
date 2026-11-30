@@ -15,7 +15,7 @@ This is a full monorepo containing all tools and the GUI.
 ## 2. Add remote
 
 ```bash
-git remote add origin git@github.com:YOUR_NAME/parrot-security-suite.git
+git remote add origin git@github.com:CyberJudea-Dev/parrot-security-suite.git
 ```
 
 ## 3. Push branch and tag

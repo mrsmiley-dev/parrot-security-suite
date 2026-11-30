@@ -29,7 +29,7 @@
 
 ## Known considerations
 
-- Screenshots contain local system details; review before public release if desired.
+- Screenshots were sanitized: hostname, username, interface names, and local paths are blurred.
 - CI assumes repositories are published under the same GitHub owner.
 - `.deb` / AppImage are future work.
 - The suite is an assessment aid, not a security guarantee.

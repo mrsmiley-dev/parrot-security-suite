@@ -90,4 +90,4 @@ The suite CI workflow expects the tool repositories to exist under the same GitH
 
 ## Privacy note before publishing
 
-Screenshots may show local hostname, username, interfaces, and system details. Review them before making the repository public if you want to avoid exposing local environment details.
+Screenshots have been sanitized: local hostname, username, interface names, and local paths are blurred. Review them again before publishing if you add new screenshots.
